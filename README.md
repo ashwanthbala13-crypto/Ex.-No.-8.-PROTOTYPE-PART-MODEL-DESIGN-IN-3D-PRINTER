@@ -1,4 +1,5 @@
-# Ex. No. 3   - PROTOTYPE PART MODEL DESIGN IN 3D PRINTER
+# EX 03 - To Prototype a given part model in a 3D printer.
+
 
 ### DATE: 06/10/2026
 ## AIM: 
